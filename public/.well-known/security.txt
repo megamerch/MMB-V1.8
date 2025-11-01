@@ -1,0 +1,3 @@
+Contact: https://trade.megamerchbranding.co.uk/
+Preferred-Languages: en
+Canonical: https://trade.megamerchbranding.co.uk/.well-known/security.txt
